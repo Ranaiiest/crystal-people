@@ -14,7 +14,8 @@ Build a focused, two-role workspace that makes monthly check-ins fast and meanin
 
 ## Live Demo & Screenshots
 
-- **Live Demo:** `[Add your hosted Vercel frontend URL here]`
+- [Live Demo](https://crystal-people-six.vercel.app/)
+
 
 ### Screenshots
 
